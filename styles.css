@@ -7,8 +7,9 @@ body {
     display:flex;
     background-color:#1F2937;
     padding:10px 170px 70px; /*padding for top, left/right and bottom*/
-    
+    justify-content:space-between
 }
+
 
 .header {
     margin-bottom:80px;
@@ -29,14 +30,7 @@ body {
 
 .right img{
     margin-top:auto; /*for the child of a flexbox, pushes an object to the bototm of the box*/
-    max-width:100%;
     object-fit:contain;
-
-
-}
-.left, .right {
-    flex:1;
-    min-width:0;
 }
 
 ul{
