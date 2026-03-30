@@ -1,0 +1,152 @@
+body {
+    font-family: "Roboto", sans-serif;
+    margin:0px;
+}
+
+.topContent {
+    display:flex;
+    background-color:#1F2937;
+    padding:10px 170px 70px; /*padding for top, left/right and bottom*/
+    
+}
+
+.header {
+    margin-bottom:80px;
+}
+
+.left{
+    font-size: 24px;
+    color:#F9FAF8;
+    margin-right:25px;
+}
+
+.right{ 
+    display:flex;
+    flex-direction:column;
+    
+}
+
+.right img{
+    margin-top:auto; /*for the child of a flexbox, pushes an object to the bototm of the box*/
+    width:100%;
+    object-fit:contain;
+    
+}
+.left, .right {
+    flex:1;
+    min-width:0;
+}
+
+ul{
+    font-size: 18px;
+    color:#e5e7eb;
+    list-style-type: none;
+    display:flex;
+    gap:20px;
+    white-space:nowrap; /*prevents text from wrapping to the next line*/
+    margin:0px;
+    justify-content:flex-end;
+}
+
+
+h1 {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 800px;
+    margin:0px;
+}
+
+h2{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900px;
+    text-align: center;
+    margin:0px;
+}
+
+h3 {
+    margin:0px;
+}
+
+.rides {
+    display:flex;
+    justify-content: center;
+    text-align:center;
+    gap:20px;
+
+}
+
+.rides img {
+    border-radius:20px;
+    aspect-ratio: 1/1;
+    object-fit: cover; /*crops the image to fill the square without stretching the image */
+}
+
+.ride {
+    max-width:150px;
+}
+
+.quoteBox {
+    color: #1F2937;
+    background-color:#E5E7EB;
+    padding:50px 70px 30px;
+    display:flex;
+    flex-direction:column;
+}
+.quote { /*font seems too thick, and not centering bc remember is a long word */
+    display:flex;
+    justify-content:center;
+    font-weight: 300;
+    font-size: 36px;
+    font-style: italic;
+    
+}
+
+.quotedPerson{
+    display:flex;
+    font-weight: bold;
+    justify-content:flex-end;
+    padding-right:190px;
+
+}
+
+.callToActionBox{
+    display:flex;
+    justify-content:center;
+
+}
+
+.callToAction{ /*the problem is gaps shrink when you resize, should want everything to shrink*/
+    background-color: #3882e6;
+    display:flex;
+    justify-content:space-around;
+    align-items:center; /*this keeps the box around the button from expanding when you adjust screensize*/
+    gap:20px;
+    color:white;
+    width:850px;
+    padding:40px;
+    margin: 60px 110px;
+    border-radius:5px;
+    flex-shrink:1;
+}
+
+.callToActionBox button {
+    border: 2px solid white; /* must set the border style before can adjust border color*/
+}
+
+button {
+    background-color: #3882e6;
+    border-radius:5px;
+    color:white;
+    padding:6px 20px;
+    font-weight:bold;
+    border:none;
+}
+
+.footer {
+    text-align:center;
+    background-color:#1F2937;
+    font-size:12px;
+    padding:25px;
+    color:#F9FAF8
+}
