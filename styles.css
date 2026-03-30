@@ -23,14 +23,16 @@ body {
 .right{ 
     display:flex;
     flex-direction:column;
+    align-items: flex-end;
     
 }
 
 .right img{
     margin-top:auto; /*for the child of a flexbox, pushes an object to the bototm of the box*/
-    width:100%;
+    max-width:100%;
     object-fit:contain;
-    
+
+
 }
 .left, .right {
     flex:1;
@@ -80,6 +82,7 @@ h3 {
     border-radius:20px;
     aspect-ratio: 1/1;
     object-fit: cover; /*crops the image to fill the square without stretching the image */
+
 }
 
 .ride {
