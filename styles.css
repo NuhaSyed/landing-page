@@ -32,7 +32,10 @@ body {
     margin-top:auto; /*for the child of a flexbox, pushes an object to the bototm of the box*/
     object-fit:contain;
 }
-
+.SecondHero {
+    font-size: 18px;
+    color:#e5e7eb;
+}
 ul{
     font-size: 18px;
     color:#e5e7eb;
